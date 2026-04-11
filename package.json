@@ -1,0 +1,24 @@
+{
+  "name": "blockaid-nexus",
+  "version": "1.0.0",
+  "description": "ReliefProof is a full-stack MVP showing how blockchain-style logging and simple AI rules can improve transparency in disaster relief.",
+  "main": "index.js",
+  "type": "module",
+  "engines": {
+    "node": ">=22.10.0"
+  },
+  "scripts": {
+    "compile:contracts": "hardhat compile",
+    "deploy:flow:testnet": "hardhat run scripts/deploy-flow-testnet.js --network flowEvmTestnet",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.2",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.15.0",
+    "hardhat": "^3.3.0"
+  }
+}
